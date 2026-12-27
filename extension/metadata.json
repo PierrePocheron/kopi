@@ -1,0 +1,8 @@
+{
+  "uuid": "kopi@pierre.local",
+  "name": "Kopi",
+  "description": "Keyboard-driven clipboard history for text and PNG images, opened under the pointer with Super+Shift+C.\n\nKopi reads the clipboard to build its history. The history lives in memory only: nothing is written to disk, every entry expires after 24 hours, and content marked as secret by password managers is ignored. While the screen is locked, nothing is captured and the panel cannot be opened.",
+  "shell-version": ["48"],
+  "settings-schema": "org.gnome.shell.extensions.kopi",
+  "gettext-domain": "kopi"
+}

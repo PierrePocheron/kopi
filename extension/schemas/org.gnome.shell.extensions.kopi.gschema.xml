@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="kopi">
+  <schema id="org.gnome.shell.extensions.kopi" path="/org/gnome/shell/extensions/kopi/">
+    <key name="toggle-panel" type="as">
+      <default><![CDATA[['<Super><Shift>c']]]></default>
+      <summary>Shortcut that opens and closes the history panel</summary>
+    </key>
+    <key name="history-size" type="i">
+      <range min="10" max="500"/>
+      <default>200</default>
+      <summary>Maximum number of entries kept in the history</summary>
+    </key>
+    <key name="appearance" type="s">
+      <choices>
+        <choice value="system"/>
+        <choice value="light"/>
+        <choice value="dark"/>
+      </choices>
+      <default>'system'</default>
+      <summary>Panel colours: follow the shell theme, or force light or dark</summary>
+    </key>
+  </schema>
+</schemalist>

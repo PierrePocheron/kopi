@@ -1,0 +1,6 @@
+{
+  "uuid": "rebase-probe@kopi.test",
+  "name": "Kopi rebase probe",
+  "description": "Test fixture: enabled before Kopi, so GNOME Shell disables then re-enables Kopi (a rebase) when this probe is disabled.",
+  "shell-version": ["48"]
+}
