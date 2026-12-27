@@ -13,7 +13,7 @@ The screenshot uses made-up sample data.
 
 ## 📦 Install
 
-Kopi is not published on extensions.gnome.org. Install it from the archive built by `make pack`:
+Kopi is not published on extensions.gnome.org. Download the archive from the [releases page](https://github.com/PierrePocheron/kopi/releases) and run the last command below, or build it yourself with `make pack`:
 
 ```sh
 git clone https://github.com/PierrePocheron/kopi.git

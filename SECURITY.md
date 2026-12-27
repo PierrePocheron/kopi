@@ -4,7 +4,7 @@ Kopi reads the clipboard of the desktop session, so security reports are taken s
 
 ## Supported versions
 
-Only the latest commit on the default branch is supported. There is no tagged release yet. The only GNOME Shell version Kopi is tested on is 48.
+Only the latest release and the latest commit on the default branch are supported. The only GNOME Shell version Kopi is tested on is 48.
 
 ## Reporting a vulnerability
 
